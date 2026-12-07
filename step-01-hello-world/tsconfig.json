@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    /* TypeScript 7 type-checks only; Wrangler bundles the code with esbuild. */
+    "noEmit": true,
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "types": ["./worker-configuration.d.ts", "node", "@cloudflare/vitest-pool-workers"]
+  },
+  "files": ["./worker-configuration.d.ts"],
+  "include": ["src/**/*.ts", "test/**/*.ts"]
+}

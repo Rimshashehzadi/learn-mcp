@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "learn-mcp-step-01",
+  "main": "src/index.ts",
+  // Lowered from today's date (2026-12-06) to the newest date this Wrangler
+  // binary supports (2026-08-22): the test runner refuses later dates.
+  // Still after 2026-08-04, so Node compatibility stays on by default and
+  // no nodejs_compat flag is needed.
+  "compatibility_date": "2026-08-22",
+  // No nodejs_compat flag: Node.js compatibility is on by default for
+  // compatibility dates from 2026-08-04 onwards.
+  "observability": {
+    "enabled": true
+  }
+}
